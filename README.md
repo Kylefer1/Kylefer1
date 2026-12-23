@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hey there!
 
-<!--
-**Kylefer1/Kylefer1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm naturally curious and enjoy digging into how things work. I like testing ideas, solving problems, and discovering things that might have otherwise gone unnoticed.
 
-Here are some ideas to get you started:
+### My interests
+- Artificial intelligence and locally hosted LLMs
+- JavaScript, Node.js, and automation
+- Game code exploration and hidden content
+- Cryptography and unsolved ciphers
+- Beekeeping and hands-on tinkering
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I enjoy learning through experimentation, questioning assumptions, and following the evidence wherever it leads.
+
+## Projects
+
+- [Snowman's Apiary](https://snowmansapiary.com) — my apiary website
+- [Crusaders dev-menu unlock](https://github.com/Kylefer1/crusaders-devmenu-unlock) — a Kingdom Under Fire: The Crusaders mod
